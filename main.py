@@ -17,7 +17,7 @@ class Hero:
         self.health += 1
 
 
-hero1 = Hero("Эран", 5, 100, 10)
+hero1 = Hero("Эрен", 5, 100, 10)
 hero2 = Hero("Микаса", 3, 80, 7)
 
 hero1.greet()
